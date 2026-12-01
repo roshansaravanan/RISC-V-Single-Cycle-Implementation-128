@@ -10,7 +10,7 @@ modules:
   main_control:       {source_files: [Main_Control/mainctrl.sv]}
   id_stage:           {source_files: [ID_Stage/ID.sv]}
   alu:                {source_files: [ALU/alu.sv]}
-  alu_control:        {source_files: [ALU_Control/aluctrl.sv]}
+  alu_control:        {source_files: [ALU_Control/alucntrl.sv]}
   ex_stage:           {source_files: [EX_Stage/EX.sv]}
   wb_stage:           {source_files: [WB_Stage/WB.sv]}
   single_cycle_riscv: {source_files: [Single_Cycle_RISCV/riscv.sv]}
